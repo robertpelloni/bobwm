@@ -3,7 +3,7 @@
 > **Provenance.** Robert (Dec 18, 2026) directed that this program's
 > builder prompts be based on **bob prompt #1**. The canonical text was
 > located later that day: Robert identified **prompts.txt** (10,181
-> bytes, SHA-256 7ead75eaad3655f5fd28f05f863da9478c1f4af618da4aae70c8c29ee8b316ae)
+> bytes, SHA-256 eadb1ac0258f0b376a914ef4eb6907750c9671f63719e8f0fcd9b472d3c14e04)
 > and confirmed it as the correct updated builder prompt. The slot below
 > carries it verbatim (mirroring btk's filled slot), and the same text
 > sits in this repo's root as `prompts.txt`. After the slot, this file
