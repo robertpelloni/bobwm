@@ -1,0 +1,15 @@
+[submodule "refs/gtk"]
+	path = refs/gtk
+	url = https://github.com/GNOME/gtk.git
+[submodule "refs/kwin"]
+	path = refs/kwin
+	url = https://github.com/KDE/kwin.git
+[submodule "refs/plasma-workspace"]
+	path = refs/plasma-workspace
+	url = https://github.com/KDE/plasma-workspace.git
+[submodule "refs/btk"]
+	path = refs/btk
+	url = https://github.com/robertpelloni/btk.git
+[submodule "refs/explorerexedecompiled"]
+	path = refs/explorerexedecompiled
+	url = https://github.com/candlestixxx/explorerexedecompiled.git
