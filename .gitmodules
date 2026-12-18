@@ -13,3 +13,21 @@
 [submodule "refs/explorerexedecompiled"]
 	path = refs/explorerexedecompiled
 	url = https://github.com/candlestixxx/explorerexedecompiled.git
+[submodule "refs/mutter"]
+	path = refs/mutter
+	url = https://github.com/GNOME/mutter.git
+[submodule "refs/weston"]
+	path = refs/weston
+	url = https://gitlab.freedesktop.org/wayland/weston.git
+[submodule "refs/i3"]
+	path = refs/i3
+	url = https://github.com/i3/i3.git
+[submodule "refs/openbox"]
+	path = refs/openbox
+	url = https://github.com/danakj/openbox.git
+[submodule "refs/awesome"]
+	path = refs/awesome
+	url = https://github.com/awesomeWM/awesome.git
+[submodule "refs/dwm"]
+	path = refs/dwm
+	url = https://git.suckless.org/dwm
