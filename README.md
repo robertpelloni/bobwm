@@ -37,3 +37,14 @@ bobwm is implemented with **bobui/btk** — the super toolkit from the
 bcs/bqt/bgtk line, merged with blib. Window management, shell chrome, and the
 Explorer redo's shell surface all build on that one toolkit, with BobCore
 underneath for file/data semantics.
+
+## Added Dec 18, 2026 — window-manager references (Robert's ruling)
+
+| Path | Source | Pin |
+|---|---|---|
+| refs/mutter | GNOME/mutter | 41875922dabba1b03afd2edf3a5b5da8ad02ef9a |
+| refs/weston | gitlab.freedesktop.org/wayland/weston | 13ee7328333af1300335eaa56946f021325185e3 |
+| refs/i3 | i3/i3 | 8a97b0feaf1aefc1a3a9828c29df8d540344f741 |
+| refs/openbox | danakj/openbox | 3a2fbc65186c54855915490ec3d0b4b2ddc079ea |
+| refs/awesome | awesomeWM/awesome | e63e0dedf65a8db77fbc07d0ad952f770f04b719 |
+| refs/dwm | git.suckless.org/dwm | ab7a3371496c1ac2c1b7c8d40851abb921bf9b98 |
