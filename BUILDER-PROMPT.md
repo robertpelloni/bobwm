@@ -31,3 +31,42 @@ You are building **bobwm** — a window manager rebuilt with **bobui/btk**.
 5. **Honesty of state.** Verified facts distinct from claims; tests assert
    real behaviour; commit and push when automated checks pass, stop and
    report on any failure.
+
+---
+
+## Build instructions — added Dec 18, 2026 (documentation only; no build run)
+## Toolchain
+Two build families: Meson + Ninja for the GNOME/Wayland line (mutter,
+weston) and CMake + Extra CMake Modules for the KDE line (kwin,
+plasma-workspace); the X11 line (i3, openbox, awesome, dwm) is plain
+make/configure against XCB/Xlib headers. btk (the toolkit layer) is this
+repo's own dependency and builds first.
+
+## Build order (against the pinned references)
+1. `btk/` at its pin — bobwm is built ON the toolkit, never beside it.
+2. Standalone reference builds, one compositor/WM at a time, each in a
+   nested session: `refs/weston` (Meson), `refs/mutter` (Meson),
+   `refs/kwin` + `refs/plasma-workspace` (CMake/ECM), then the X11 set
+   (`refs/i3`, `refs/openbox`, `refs/awesome`, `refs/dwm`).
+3. The combined bobwm work starts only once every reference runs nested.
+
+## Entry points
+Meson: `meson setup build && ninja -C build`. KDE: `cmake -B build -G
+Ninja && ninja -C build`. X11 WMs: their in-tree `make`. Nested test
+sessions: `weston --backend=headless` or Xephyr for X11 — NEVER replace or
+restart the developer's running session to test a window manager.
+
+## Verification a builder runs first
+1. Pin audit against .gitmodules and registry §5/§6.
+2. Each reference compositor/WM launches in a nested/headless session and
+   opens one client window — launch evidence, not build output, is the
+   pass.
+3. The explorer.exe reference line stays clean-room: behavioural specs
+   only, no Microsoft code or assets cross into this repo.
+
+**Standing constraints on any future build:** the pinned references are
+read-only inputs — never edit inside a submodule; all combined code lands in
+this repo's own tree. Licences are load-bearing: record provenance per
+component before absorbing anything. Any failure stops and is reported;
+nothing is claimed built on the strength of a command merely having run —
+verification output is the evidence.
