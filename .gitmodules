@@ -7,9 +7,9 @@
 [submodule "refs/plasma-workspace"]
 	path = refs/plasma-workspace
 	url = https://github.com/KDE/plasma-workspace.git
-[submodule "refs/btk"]
-	path = refs/btk
-	url = https://github.com/robertpelloni/btk.git
+[submodule "refs/bobtk"]
+	path = refs/bobtk
+	url = https://github.com/robertpelloni/bobtk.git
 [submodule "refs/explorerexedecompiled"]
 	path = refs/explorerexedecompiled
 	url = https://github.com/candlestixxx/explorerexedecompiled.git

@@ -48,3 +48,10 @@ underneath for file/data semantics.
 | refs/openbox | danakj/openbox | 3a2fbc65186c54855915490ec3d0b4b2ddc079ea |
 | refs/awesome | awesomeWM/awesome | e63e0dedf65a8db77fbc07d0ad952f770f04b719 |
 | refs/dwm | git.suckless.org/dwm | ab7a3371496c1ac2c1b7c8d40851abb921bf9b98 |
+
+## Dec 18, 2026 — toolkit pin updated
+
+The toolkit reference was renamed with its repo: `refs/btk` (the pre-merge
+staging pin) is now `refs/bobtk`, pointing at robertpelloni/bobtk's current
+HEAD — the merged toolkit (bobtk + blib, 35 references) as renamed on
+Dec 18, 2026.
