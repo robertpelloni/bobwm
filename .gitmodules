@@ -31,3 +31,11 @@
 [submodule "refs/dwm"]
 	path = refs/dwm
 	url = https://git.suckless.org/dwm
+
+[submodule "refs/explorerpatcher"]
+	path = refs/explorerpatcher
+	url = https://github.com/valinet/ExplorerPatcher.git
+
+[submodule "refs/open-shell"]
+	path = refs/open-shell
+	url = https://github.com/Open-Shell/Open-Shell-Menu.git
