@@ -39,3 +39,7 @@
 [submodule "refs/open-shell"]
 	path = refs/open-shell
 	url = https://github.com/Open-Shell/Open-Shell-Menu.git
+
+[submodule "refs/win4wine"]
+	path = refs/win4wine
+	url = https://github.com/mikuta0407/win4wine.git
