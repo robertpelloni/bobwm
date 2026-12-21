@@ -43,3 +43,31 @@
 [submodule "refs/win4wine"]
 	path = refs/win4wine
 	url = https://github.com/mikuta0407/win4wine.git
+
+[submodule "refs/windhawk"]
+	path = refs/windhawk
+	url = https://github.com/ramensoftware/windhawk.git
+
+[submodule "refs/files"]
+	path = refs/files
+	url = https://github.com/files-community/Files.git
+
+[submodule "refs/translucenttb"]
+	path = refs/translucenttb
+	url = https://github.com/TranslucentTB/TranslucentTB.git
+
+[submodule "refs/eartrumpet"]
+	path = refs/eartrumpet
+	url = https://github.com/File-New-Project/EarTrumpet.git
+
+[submodule "refs/cairoshell"]
+	path = refs/cairoshell
+	url = https://github.com/cairoshell/cairoshell.git
+
+[submodule "refs/rainmeter"]
+	path = refs/rainmeter
+	url = https://github.com/rainmeter/rainmeter.git
+
+[submodule "refs/explorerplusplus"]
+	path = refs/explorerplusplus
+	url = https://github.com/derceg/explorerplusplus.git
