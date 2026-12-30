@@ -7,6 +7,7 @@
 Layer 3 of BDK. bobwm is the window-manager and shell layer: the Explorer redo's shell surface builds here, on the bobtk toolkit, with BobCore underneath for file/data semantics. Its reference set covers the major window managers and shells, the Windows shell-companion ecosystem (ExplorerPatcher, Open-Shell, Windhawk, TranslucentTB, EarTrumpet, Cairo Shell, Rainmeter, Explorer++), win4wine (the Wine-shell reference), and the toolkit itself.
 
 No implementation work has been run. On Dec 20, 2026 Robert chose Explorer decomp testing ahead of running bobwm; bobwm stays parked behind that priority as well as the general build park.
+
 **Build state: PARKED by Robert's standing ruling.** The BDK build is parked — the structure below is intact and held for the build when Robert authorizes it. Parked is not abandoned, and nothing in this repository is under active development.
 
 **Program:** BDK (Bob Development Kit), United Beats Technology Company (United Beats LLC). Layer record: the BDK split registry, held by the BDK hub lane.
