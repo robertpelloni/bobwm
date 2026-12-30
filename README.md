@@ -35,7 +35,7 @@ No implementation work has been run. On Dec 20, 2026 Robert chose Explorer decom
 | refs/rainmeter | https://github.com/rainmeter/rainmeter.git | 0495f4f0062b515f8bb51acd839b94b3c1f00753 |
 | refs/translucenttb | https://github.com/TranslucentTB/TranslucentTB.git | 62276f0d1b43be03ada0ae90063f2cb95a74c2f3 |
 | refs/weston | https://gitlab.freedesktop.org/wayland/weston.git | 13ee7328333af1300335eaa56946f021325185e3 |
-| refs/win4wine | https://github.com/mikuta0407/win4wine.git | a048ac9d6df5e19d25e7030729575b16950ed6a0 |
+| refs/win4wine | https://github.com/mikuta0407/win4wine.git | fe24bd4e4ca8bb01528b5f7c3658979dd41c0ea7 |
 | refs/windhawk | https://github.com/ramensoftware/windhawk.git | 929b711c063b7b976b3e1727bde30dd34823e68c |
 
 ## Clean-room wall
